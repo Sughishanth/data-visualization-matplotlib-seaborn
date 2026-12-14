@@ -5,6 +5,10 @@ This project focuses on analyzing and visualizing the Seaborn Tips dataset using
 
 The project presents meaningful insights through different types of visualizations.
 
+## Dashboard Preview
+
+![Data Visualization Dashboard](images/tips_dashboard.png)
+
 ## Objectives
 - Understand data distribution using histograms.
 - Compare tip amounts using box plots.
